@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "BuildSo"
+rootProject.name = "buildSo"
 include(":app")
